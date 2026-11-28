@@ -20,7 +20,7 @@ import {
   X,
 } from "lucide-react";
 
-const WHATSAPP_NUMBER = "919876543210";
+const WHATSAPP_NUMBER = "919523631505";
 
 const blends = [
   {
